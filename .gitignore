@@ -1,0 +1,39 @@
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+
+# Dados reais (gerados pelo programa)
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.xlsx
+*.xls
+*.csv
+*.xml
+*.rem
+*.ret
+anexos/
+backups/
+entrada/
+saida/
+
+# Python / build
+__pycache__/
+*.pyc
+venv/
+.venv/
+node_modules/
+dist/
+build/
+*.spec
+
+# Local
+.claude/settings.local.json
+run.txt
